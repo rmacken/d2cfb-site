@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>D2 Scoreboard</title>
-<meta name="description" content="D2 Scoreboard, an independent NCAA Division II football scoreboard, is offline.">
+<meta name="description" content="D2 Scoreboard, a fast, mobile-first home for NCAA Division II football fans, is back at the drawing board for the offseason and gearing up to return next season.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
@@ -13,10 +13,13 @@
 * { box-sizing: border-box; }
 html { font-family: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper); }
 body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 1.25rem; }
-main { width: 100%; max-width: 32rem; }
+main { width: 100%; max-width: 36rem; }
 .mark { display: block; width: 3rem; height: 3rem; margin-bottom: 1rem; }
-h1 { font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.2; margin: 0 0 .5rem; }
-p { margin: 0 0 .5rem; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+p { margin: 0 0 .9rem; line-height: 1.55; overflow-wrap: anywhere; }
+.sign { margin-top: 1.25rem; }
+.sign p { margin: 0 0 .25rem; }
+.role { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -27,10 +30,16 @@ p { margin: 0 0 .5rem; line-height: 1.5; color: var(--muted); overflow-wrap: any
 <path d="M13 15h38" stroke="#7c9c87" stroke-width="2" stroke-linecap="round"/>
 <text x="32" y="41" fill="#fff" font-family="Arial, sans-serif" font-weight="800" font-size="30" text-anchor="middle" letter-spacing="-2">D2</text>
 </svg>
-<h1>D2 Scoreboard is offline</h1>
-<p>The scoreboard, statistics, rankings and stories for NCAA Division II football have been retired.</p>
-<p>Score alerts and reader accounts have ended, and no more email will be sent.</p>
-<p>Thank you to everyone who followed along.</p>
+<h1 class="visually-hidden">D2 Scoreboard</h1>
+<p>Football is the greatest sport ever invented. I played college ball on a scholarship at the D2 level, and I couldn't be more grateful or proud of that experience. Incredible athletes and hard-nosed football exist well beyond the FBS, and Division II is proof. The coaches, players, and fans in D2 genuinely love the game, and the community around it is unmatched.</p>
+<p>I built this site to pour my passion for football - and my pride in Division II - into something this level has long deserved: a fast, mobile-first home built specifically for D2 fans.</p>
+<p>If you are a returning visitor, thank you for riding with me this season. If you are landing here for the first time during the offseason, welcome - things are quiet right now because we are back at the drawing board. We are gearing up to return next season with better backing, deeper and broader data, and a top-tier platform dedicated to Division II football and its players.</p>
+<p>At the heart of it all will remain what started this project in the first place: a clean, elegant mobile scoreboard to track D2 football without fighting through layers of ads and spam just to check a score.</p>
+<div class="sign">
+<p>See you next season,</p>
+<p>Ryan</p>
+<p class="role">Founder, D2 Scoreboard (D2CFB.com)</p>
+</div>
 </main>
 </body>
 </html>
