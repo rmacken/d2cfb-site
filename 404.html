@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D2 Scoreboard</title>
+<meta name="description" content="D2 Scoreboard, an independent NCAA Division II football scoreboard, is offline.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root { --ink: #14211b; --muted: #59665e; --paper: #f3f5f2; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e8efe9; --muted: #a9b7ad; --paper: #0f1a14; } }
+* { box-sizing: border-box; }
+html { font-family: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--paper); }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 1.25rem; }
+main { width: 100%; max-width: 32rem; }
+.mark { display: block; width: 3rem; height: 3rem; margin-bottom: 1rem; }
+h1 { font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.2; margin: 0 0 .5rem; }
+p { margin: 0 0 .5rem; line-height: 1.5; color: var(--muted); overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+<svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+<rect width="64" height="64" rx="14" fill="#123c26"/>
+<path d="M11 46c13 6 29 6 42 0" fill="none" stroke="#e4b400" stroke-width="4" stroke-linecap="round"/>
+<path d="M13 15h38" stroke="#7c9c87" stroke-width="2" stroke-linecap="round"/>
+<text x="32" y="41" fill="#fff" font-family="Arial, sans-serif" font-weight="800" font-size="30" text-anchor="middle" letter-spacing="-2">D2</text>
+</svg>
+<h1>D2 Scoreboard is offline</h1>
+<p>The scoreboard, statistics, rankings and stories for NCAA Division II football have been retired.</p>
+<p>Score alerts and reader accounts have ended, and no more email will be sent.</p>
+<p>Thank you to everyone who followed along.</p>
+</main>
+</body>
+</html>
